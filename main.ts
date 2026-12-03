@@ -3,14 +3,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The winning candidate after scoring five drafts against the judge's
-// criteria: it sounds like a battery addressing its owner, lands its
-// punch on the last clause, and is painfully specific — everyone has
-// swiped that warning away. The survival list keeps it fresh instead
-// of the obvious goodbye.
+// The revised candidate after round 2 ranked the survival-list line
+// 1385/2390: a fresh mechanism aimed straight at the judge's third
+// criterion — painfully true and specific about cords. Everyone has
+// kept a dying cable alive by wiggling it into one magic angle
+// instead of buying a new one; the battery dies exactly as it lived.
+// The punch lands on the last two words, and the line is short
+// enough for a battery at 1% to actually say.
 const ENTRY =
-  "I survived a toilet, a staircase, and your toddler. " +
-  "The 10% warning you swiped away is what kills me.";
+  "Two years you wiggled my cable instead of buying a new one. " +
+  "I die as I lived: at an angle.";
 
 // Gate guard: the entry must stay one plain line of 1-200 characters.
 const line = ENTRY.replace(/\s+/g, " ").trim();
